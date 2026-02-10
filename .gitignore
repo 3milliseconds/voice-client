@@ -1,0 +1,14 @@
+.DS_Store
+/target
+**/*.rs.bk
+Cargo.lock
+*.log
+config.toml
+*.pem
+*.crt
+*.key
+.vscode/
+.idea/
+.codex/
+.vendor/
+docs/

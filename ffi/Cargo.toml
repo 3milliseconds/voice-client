@@ -1,0 +1,14 @@
+[package]
+name = "voice-ffi"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[build-dependencies]
+cc = "1.0"
+pkg-config = "0.3"
+
+[lib]
+name = "voice_ffi"
+crate-type = ["rlib"]

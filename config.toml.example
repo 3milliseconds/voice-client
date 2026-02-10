@@ -1,0 +1,23 @@
+[sip]
+server_ip = "208.69.29.54"
+server_port = 5061
+from_number = "+15512041686"
+transport = "tls"
+use_mtls = true
+local_ip = "128.6.3.10"
+
+[tls]
+ca_path = "/path/to/digicert-ca.pem"
+client_cert_path = "/path/to/client.crt"
+client_key_path = "/path/to/client.key"
+
+[media]
+codecs = ["pcmu", "pcma"]
+ptime_ms = 20
+srtp_mode = "mandatory"
+dtmf_payload_type = 101
+local_ip = "128.6.3.10"
+
+[audio]
+input_device = "default"
+output_device = "default"
